@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+  font-family: Segoe UI, Arial;
+}
+
+body {
+  margin: 0;
+  background: #f1f5f9;
+}
+
+.layout {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 260px;
+  background: #020617;
+  color: #e5e7eb;
+  padding: 24px;
+}
+
+.sidebar button, select {
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+.wallet {
+  font-size: 11px;
+  margin-top: 10px;
+  word-break: break-all;
+}
+
+.content {
+  flex: 1;
+  padding: 32px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+}
+
+.status {
+  background: #dcfce7;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+.card {
+  background: white;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5f5;
+  margin-top: 10px;
+}
+
+textarea {
+  min-height: 80px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+}
+
+.item {
+  background: #f8fafc;
+  border-left: 4px solid #2563eb;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+}

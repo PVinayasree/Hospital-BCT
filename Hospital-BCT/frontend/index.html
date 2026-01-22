@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hospital Blockchain EHR</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/web3@1.10.0/dist/web3.min.js"></script>
+</head>
+<body>
+
+<div class="layout">
+
+  <aside class="sidebar">
+    <h2>Hospital-BCT</h2>
+    <p class="subtitle">Blockchain EHR Console</p>
+
+    <button onclick="connect()">Connect MetaMask</button>
+    <div class="wallet" id="wallet">Not Connected</div>
+
+    <select id="role" onchange="setRole()">
+      <option value="">Select Role</option>
+      <option value="DOCTOR">Doctor</option>
+      <option value="LAB">Lab</option>
+      <option value="PHARMACY">Pharmacy</option>
+    </select>
+  </aside>
+
+  <main class="content">
+
+    <header class="topbar">
+      <h1>Electronic Health Record</h1>
+      <span class="status">Private Ethereum Network</span>
+    </header>
+
+    <section class="card">
+      <h3>Patient ID</h3>
+      <input id="pid" placeholder="P001">
+    </section>
+
+
+    <section class="card actions">
+      <h3>Clinical Actions</h3>
+      <div class="action-buttons">
+        <button id="admitBtn" onclick="admit()">Admit</button>
+        <button id="icuBtn" onclick="icu()">ICU Update</button>
+        <button id="emergencyBtn" onclick="emergency()">Emergency</button>
+        <button id="labBtn" onclick="lab()">Add Lab Result</button>
+        <button id="pharmaBtn" onclick="pharmacy()">Add Prescription</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Medical Timeline</h3>
+      <div id="timeline"></div>
+    </section>
+
+  </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
